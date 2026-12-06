@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project state
 
-`hookhub` is a Next.js App Router app (TypeScript, Tailwind v4, daisyUI 5). The MVP main page from `docs/spec.md` is implemented: `app/page.tsx` renders `HookGrid` → `HookCard` → `CategoryBadge` from `data/hooks.ts`. There is no test framework or git repository yet.
+`hookhub` is a Next.js App Router app (TypeScript, Tailwind v4, daisyUI 5). The MVP main page from `docs/spec.md` is implemented: `app/page.tsx` renders `HookGrid` → `HookCard` → `CategoryBadge` from `data/hooks.ts`. There is no test framework yet. The code is in git, and `origin` is https://github.com/zoliverz/hookhub with `main` as the default branch.
 
 ## What we're building
 
